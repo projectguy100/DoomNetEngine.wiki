@@ -6,3 +6,6 @@ You can contribute by opening a pull request.
 Read the
 <a href="https://projectguy100.github.io/[DoomNetEngine](https://projectguy100.github.io/DoomNetEngine/Policy.md">Policy</a>
 first
+
+
+© 2024 DoomNet Engine
