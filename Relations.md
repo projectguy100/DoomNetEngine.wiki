@@ -1,0 +1,1 @@
+This project has no relations to other projects like the DoomsDay Engine which is a game whislt this is a search engine for Habs.
